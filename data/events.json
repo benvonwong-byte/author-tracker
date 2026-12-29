@@ -1,15 +1,15 @@
 {
- "fetchedAt": "2026-12-28T11:25:18.444Z",
+ "fetchedAt": "2026-12-29T11:26:19.039Z",
  "horizonDays": 400,
  "sources": [
   {
-   "id": "author:bayo-akomolafe:0",
-   "label": "Bayo Akomolafe",
+   "id": "author:iain-mcgilchrist:0",
+   "label": "Iain McGilchrist",
    "kind": "author",
-   "url": "https://www.bayoakomolafe.net/engagements",
+   "url": "https://channelmcgilchrist.com/events/",
    "ok": true,
    "count": 0,
-   "parsed": 0
+   "parsed": 22
   },
   {
    "id": "author:charles-eisenstein:0",
@@ -21,42 +21,6 @@
    "parsed": 1
   },
   {
-   "id": "author:jeremy-lent:0",
-   "label": "Jeremy Lent",
-   "kind": "author",
-   "url": "https://www.jeremylent.com/event-archive",
-   "ok": true,
-   "count": 0,
-   "parsed": 0
-  },
-  {
-   "id": "author:adam-tooze:0",
-   "label": "Adam Tooze",
-   "kind": "author",
-   "url": "https://adamtooze.com/talks/",
-   "ok": true,
-   "count": 0,
-   "parsed": 30
-  },
-  {
-   "id": "author:lene-rachel-andersen:0",
-   "label": "Lene Rachel Andersen",
-   "kind": "author",
-   "url": "https://www.nordicbildung.org/events/",
-   "ok": true,
-   "count": 0,
-   "parsed": 0
-  },
-  {
-   "id": "author:iain-mcgilchrist:0",
-   "label": "Iain McGilchrist",
-   "kind": "author",
-   "url": "https://channelmcgilchrist.com/events/",
-   "ok": true,
-   "count": 0,
-   "parsed": 22
-  },
-  {
    "id": "author:paul-kingsnorth:0",
    "label": "Paul Kingsnorth",
    "kind": "author",
@@ -66,19 +30,10 @@
    "parsed": 0
   },
   {
-   "id": "author:rebecca-solnit:0",
-   "label": "Rebecca Solnit",
+   "id": "author:lene-rachel-andersen:0",
+   "label": "Lene Rachel Andersen",
    "kind": "author",
-   "url": "https://www.rebeccasolnit.net/events1.html",
-   "ok": true,
-   "count": 0,
-   "parsed": 9
-  },
-  {
-   "id": "author:annie-jacobsen:0",
-   "label": "Annie Jacobsen",
-   "kind": "author",
-   "url": "https://www.anniejacobsen.com/calendar?format=json",
+   "url": "https://www.nordicbildung.org/events/",
    "ok": true,
    "count": 0,
    "parsed": 0
@@ -93,10 +48,55 @@
    "parsed": 0
   },
   {
+   "id": "author:bayo-akomolafe:0",
+   "label": "Bayo Akomolafe",
+   "kind": "author",
+   "url": "https://www.bayoakomolafe.net/engagements",
+   "ok": true,
+   "count": 0,
+   "parsed": 0
+  },
+  {
+   "id": "author:rebecca-solnit:0",
+   "label": "Rebecca Solnit",
+   "kind": "author",
+   "url": "https://www.rebeccasolnit.net/events1.html",
+   "ok": true,
+   "count": 0,
+   "parsed": 9
+  },
+  {
+   "id": "author:adam-tooze:0",
+   "label": "Adam Tooze",
+   "kind": "author",
+   "url": "https://adamtooze.com/talks/",
+   "ok": true,
+   "count": 0,
+   "parsed": 30
+  },
+  {
    "id": "author:timothy-snyder:0",
    "label": "Timothy Snyder",
    "kind": "author",
    "url": "https://timothysnyder.org/events",
+   "ok": true,
+   "count": 0,
+   "parsed": 0
+  },
+  {
+   "id": "author:annie-jacobsen:0",
+   "label": "Annie Jacobsen",
+   "kind": "author",
+   "url": "https://www.anniejacobsen.com/calendar?format=json",
+   "ok": true,
+   "count": 0,
+   "parsed": 0
+  },
+  {
+   "id": "author:rupert-read:0",
+   "label": "Rupert Read",
+   "kind": "author",
+   "url": "https://rupertread.net/events/",
    "ok": true,
    "count": 0,
    "parsed": 0
@@ -109,15 +109,6 @@
    "ok": true,
    "count": 0,
    "parsed": 0
-  },
-  {
-   "id": "author:yuval-noah-harari:0",
-   "label": "Yuval Noah Harari",
-   "kind": "author",
-   "url": "https://www.ynharari.com/events-page/",
-   "ok": true,
-   "count": 1,
-   "parsed": 159
   },
   {
    "id": "author:timnit-gebru:0",
@@ -138,22 +129,13 @@
    "parsed": 5
   },
   {
-   "id": "author:ruha-benjamin:0",
-   "label": "Ruha Benjamin",
+   "id": "author:yuval-noah-harari:0",
+   "label": "Yuval Noah Harari",
    "kind": "author",
-   "url": "https://www.ruhabenjamin.com/events?format=json",
+   "url": "https://www.ynharari.com/events-page/",
    "ok": true,
-   "count": 0,
-   "parsed": 0
-  },
-  {
-   "id": "author:rupert-read:0",
-   "label": "Rupert Read",
-   "kind": "author",
-   "url": "https://rupertread.net/events/",
-   "ok": true,
-   "count": 0,
-   "parsed": 0
+   "count": 1,
+   "parsed": 159
   },
   {
    "id": "author:alex-hanna:0",
@@ -165,13 +147,13 @@
    "parsed": 31
   },
   {
-   "id": "author:melanie-mitchell:0",
-   "label": "Melanie Mitchell",
+   "id": "author:ruha-benjamin:0",
+   "label": "Ruha Benjamin",
    "kind": "author",
-   "url": "https://melaniemitchell.me/",
+   "url": "https://www.ruhabenjamin.com/events?format=json",
    "ok": true,
-   "count": 12,
-   "parsed": 59
+   "count": 0,
+   "parsed": 0
   },
   {
    "id": "author:audrey-tang:0",
@@ -186,6 +168,15 @@
    "error": "HTTP 404"
   },
   {
+   "id": "author:melanie-mitchell:0",
+   "label": "Melanie Mitchell",
+   "kind": "author",
+   "url": "https://melaniemitchell.me/",
+   "ok": true,
+   "count": 12,
+   "parsed": 59
+  },
+  {
    "id": "author:rutger-bregman:0",
    "label": "Rutger Bregman",
    "kind": "author",
@@ -193,24 +184,6 @@
    "ok": true,
    "count": 0,
    "parsed": 0
-  },
-  {
-   "id": "author:michael-e-mann:0",
-   "label": "Michael E. Mann",
-   "kind": "author",
-   "url": "https://michaelmann.net/talks-events/",
-   "ok": true,
-   "count": 1,
-   "parsed": 13
-  },
-  {
-   "id": "author:cory-doctorow:0",
-   "label": "Cory Doctorow",
-   "kind": "author",
-   "url": "https://pluralistic.net/feed/",
-   "ok": true,
-   "count": 6,
-   "parsed": 6
   },
   {
    "id": "author:marjorie-kelly:0",
@@ -222,22 +195,22 @@
    "parsed": 5
   },
   {
-   "id": "author:johann-hari:0",
-   "label": "Johann Hari",
+   "id": "author:cory-doctorow:0",
+   "label": "Cory Doctorow",
    "kind": "author",
-   "url": "https://stolenfocusbook.com/events/",
+   "url": "https://pluralistic.net/feed/",
    "ok": true,
-   "count": 0,
-   "parsed": 2
+   "count": 6,
+   "parsed": 6
   },
   {
-   "id": "author:kim-stanley-robinson:0",
-   "label": "Kim Stanley Robinson",
+   "id": "author:michael-e-mann:0",
+   "label": "Michael E. Mann",
    "kind": "author",
-   "url": "https://www.kimstanleyrobinson.info/events/?ical=1",
+   "url": "https://michaelmann.net/talks-events/",
    "ok": true,
    "count": 1,
-   "parsed": 1
+   "parsed": 13
   },
   {
    "id": "author:dougald-hine:0",
@@ -258,13 +231,22 @@
    "parsed": 0
   },
   {
-   "id": "author:andrew-boyd:0",
-   "label": "Andrew Boyd",
+   "id": "author:johann-hari:0",
+   "label": "Johann Hari",
    "kind": "author",
-   "url": "https://bettercatastrophe.com/tour",
+   "url": "https://stolenfocusbook.com/events/",
    "ok": true,
    "count": 0,
-   "parsed": 0
+   "parsed": 2
+  },
+  {
+   "id": "author:kim-stanley-robinson:0",
+   "label": "Kim Stanley Robinson",
+   "kind": "author",
+   "url": "https://www.kimstanleyrobinson.info/events/?ical=1",
+   "ok": true,
+   "count": 1,
+   "parsed": 1
   },
   {
    "id": "author:james-bridle:0",
@@ -276,13 +258,22 @@
    "parsed": 101
   },
   {
-   "id": "author:katharine-hayhoe:0",
-   "label": "Katharine Hayhoe",
+   "id": "author:amitav-ghosh:0",
+   "label": "Amitav Ghosh",
    "kind": "author",
-   "url": "https://www.katharinehayhoe.com/events/",
+   "url": "https://amitavghosh.com/news-and-events/",
    "ok": true,
    "count": 0,
-   "parsed": 1
+   "parsed": 87
+  },
+  {
+   "id": "author:andrew-boyd:0",
+   "label": "Andrew Boyd",
+   "kind": "author",
+   "url": "https://bettercatastrophe.com/tour",
+   "ok": true,
+   "count": 0,
+   "parsed": 0
   },
   {
    "id": "author:robin-wall-kimmerer:0",
@@ -294,15 +285,6 @@
    "parsed": 10
   },
   {
-   "id": "author:amitav-ghosh:0",
-   "label": "Amitav Ghosh",
-   "kind": "author",
-   "url": "https://amitavghosh.com/news-and-events/",
-   "ok": true,
-   "count": 0,
-   "parsed": 87
-  },
-  {
    "id": "author:thomas-piketty:0",
    "label": "Thomas Piketty",
    "kind": "author",
@@ -312,19 +294,28 @@
    "parsed": 2
   },
   {
+   "id": "author:katharine-hayhoe:0",
+   "label": "Katharine Hayhoe",
+   "kind": "author",
+   "url": "https://www.katharinehayhoe.com/events/",
+   "ok": true,
+   "count": 0,
+   "parsed": 1
+  },
+  {
+   "id": "author:hunter-lovins:0",
+   "label": "Hunter Lovins",
+   "kind": "author",
+   "url": "https://natcapsolutions.org/speaking/",
+   "ok": true,
+   "count": 0,
+   "parsed": 6
+  },
+  {
    "id": "author:samantha-sweetwater:0",
    "label": "Samantha Sweetwater",
    "kind": "author",
    "url": "https://www.samanthasweetwater.com/events-and-retreats",
-   "ok": true,
-   "count": 0,
-   "parsed": 0
-  },
-  {
-   "id": "author:david-bollier:0",
-   "label": "David Bollier",
-   "kind": "author",
-   "url": "https://www.bollier.org/events",
    "ok": true,
    "count": 0,
    "parsed": 0
@@ -339,6 +330,15 @@
    "parsed": 9
   },
   {
+   "id": "author:david-bollier:0",
+   "label": "David Bollier",
+   "kind": "author",
+   "url": "https://www.bollier.org/events",
+   "ok": true,
+   "count": 0,
+   "parsed": 0
+  },
+  {
    "id": "author:starhawk:0",
    "label": "Starhawk",
    "kind": "author",
@@ -346,6 +346,15 @@
    "ok": true,
    "count": 3,
    "parsed": 6
+  },
+  {
+   "id": "author:matt-haig:0",
+   "label": "Matt Haig",
+   "kind": "author",
+   "url": "https://www.matthaig.com/events/",
+   "ok": true,
+   "count": 0,
+   "parsed": 0
   },
   {
    "id": "author:becky-chambers:0",
@@ -366,24 +375,6 @@
    "parsed": 10
   },
   {
-   "id": "author:hunter-lovins:0",
-   "label": "Hunter Lovins",
-   "kind": "author",
-   "url": "https://natcapsolutions.org/speaking/",
-   "ok": true,
-   "count": 0,
-   "parsed": 6
-  },
-  {
-   "id": "author:laurie-laybourn:0",
-   "label": "Laurie Laybourn",
-   "kind": "author",
-   "url": "https://laurielaybourn.com/speaking/",
-   "ok": true,
-   "count": 0,
-   "parsed": 97
-  },
-  {
    "id": "author:jorgen-randers:0",
    "label": "Jorgen Randers",
    "kind": "author",
@@ -391,6 +382,15 @@
    "ok": true,
    "count": 0,
    "parsed": 1
+  },
+  {
+   "id": "author:llewellyn-vaughan-lee:0",
+   "label": "Llewellyn Vaughan-Lee",
+   "kind": "author",
+   "url": "https://goldensufi.org/events/",
+   "ok": true,
+   "count": 2,
+   "parsed": 2
   },
   {
    "id": "author:chris-smaje:0",
@@ -411,21 +411,30 @@
    "parsed": 65
   },
   {
-   "id": "author:llewellyn-vaughan-lee:0",
-   "label": "Llewellyn Vaughan-Lee",
-   "kind": "author",
-   "url": "https://goldensufi.org/events/",
-   "ok": true,
-   "count": 2,
-   "parsed": 2
-  },
-  {
    "id": "author:anne-therese-gennari:0",
    "label": "Anne Therese Gennari",
    "kind": "author",
    "url": "https://www.annetheresegennari.com/upcoming-events",
    "ok": true,
    "count": 1,
+   "parsed": 1
+  },
+  {
+   "id": "author:laurie-laybourn:0",
+   "label": "Laurie Laybourn",
+   "kind": "author",
+   "url": "https://laurielaybourn.com/speaking/",
+   "ok": true,
+   "count": 0,
+   "parsed": 97
+  },
+  {
+   "id": "author:david-korten:0",
+   "label": "David Korten",
+   "kind": "author",
+   "url": "https://davidkorten.org/events/",
+   "ok": true,
+   "count": 0,
    "parsed": 1
   },
   {
@@ -438,22 +447,16 @@
    "parsed": 23
   },
   {
-   "id": "author:matt-haig:0",
-   "label": "Matt Haig",
+   "id": "author:jeremy-lent:0",
+   "label": "Jeremy Lent",
    "kind": "author",
-   "url": "https://www.matthaig.com/events/",
-   "ok": true,
+   "url": "https://www.jeremylent.com/event-archive",
+   "ok": false,
    "count": 0,
-   "parsed": 0
-  },
-  {
-   "id": "author:david-korten:0",
-   "label": "David Korten",
-   "kind": "author",
-   "url": "https://davidkorten.org/events/",
-   "ok": true,
-   "count": 0,
-   "parsed": 1
+   "parsed": 0,
+   "lastGood": "2026-12-28T11:25:18.444Z",
+   "homeOnly": false,
+   "error": "fetch failed"
   },
   {
    "id": "author:matthias-schmelzer:0",
@@ -468,6 +471,17 @@
    "error": "fetch failed"
   },
   {
+   "id": "venue:albertine:0",
+   "label": "Albertine",
+   "kind": "venue",
+   "url": "https://www.albertine.com/events/",
+   "ok": true,
+   "count": 0,
+   "parsed": 3,
+   "reach": "2027-05-20",
+   "homeOnly": false
+  },
+  {
    "id": "venue:eventbrite-nyc:0",
    "label": "Eventbrite New York",
    "kind": "venue",
@@ -478,28 +492,6 @@
    "lastGood": "2026-12-23T17:57:59.441Z",
    "homeOnly": true,
    "error": "HTTP 405"
-  },
-  {
-   "id": "venue:nyu:0",
-   "label": "New York University",
-   "kind": "venue",
-   "url": "https://events.nyu.edu/live/ical/events/",
-   "ok": true,
-   "count": 0,
-   "parsed": 1017,
-   "reach": "2028-01-15",
-   "homeOnly": false
-  },
-  {
-   "id": "venue:explorers-club:0",
-   "label": "The Explorers Club",
-   "kind": "venue",
-   "url": "https://www.explorers.org/wp-json/tribe/events/v1/events?per_page=50",
-   "ok": true,
-   "count": 0,
-   "parsed": 21,
-   "reach": "2027-06-07",
-   "homeOnly": true
   },
   {
    "id": "venue:printed-matter:0",
@@ -514,6 +506,28 @@
    "error": "HTTP 403"
   },
   {
+   "id": "venue:nyu:0",
+   "label": "New York University",
+   "kind": "venue",
+   "url": "https://events.nyu.edu/live/ical/events/",
+   "ok": true,
+   "count": 0,
+   "parsed": 1020,
+   "reach": "2028-02-01",
+   "homeOnly": false
+  },
+  {
+   "id": "venue:explorers-club:0",
+   "label": "The Explorers Club",
+   "kind": "venue",
+   "url": "https://www.explorers.org/wp-json/tribe/events/v1/events?per_page=50",
+   "ok": true,
+   "count": 0,
+   "parsed": 20,
+   "reach": "2027-06-07",
+   "homeOnly": true
+  },
+  {
    "id": "venue:mcny:0",
    "label": "Museum of the City of New York",
    "kind": "venue",
@@ -522,6 +536,17 @@
    "count": 0,
    "parsed": 4,
    "reach": "2027-07-25",
+   "homeOnly": false
+  },
+  {
+   "id": "venue:pioneer-works:0",
+   "label": "Pioneer Works",
+   "kind": "venue",
+   "url": "https://pioneerworks.org/programs",
+   "ok": true,
+   "count": 0,
+   "parsed": 8,
+   "reach": "2027-04-13",
    "homeOnly": false
   },
   {
@@ -537,17 +562,6 @@
    "error": "HTTP 405"
   },
   {
-   "id": "venue:pioneer-works:0",
-   "label": "Pioneer Works",
-   "kind": "venue",
-   "url": "https://pioneerworks.org/programs",
-   "ok": true,
-   "count": 0,
-   "parsed": 8,
-   "reach": "2027-04-13",
-   "homeOnly": false
-  },
-  {
    "id": "venue:nyas:0",
    "label": "New York Academy of Sciences",
    "kind": "venue",
@@ -556,28 +570,6 @@
    "count": 0,
    "parsed": 0,
    "reach": null,
-   "homeOnly": false
-  },
-  {
-   "id": "venue:albertine:0",
-   "label": "Albertine",
-   "kind": "venue",
-   "url": "https://www.albertine.com/events/",
-   "ok": true,
-   "count": 0,
-   "parsed": 3,
-   "reach": "2027-05-20",
-   "homeOnly": false
-  },
-  {
-   "id": "venue:new-america:0",
-   "label": "New America",
-   "kind": "venue",
-   "url": "https://www.newamerica.org/events/",
-   "ok": true,
-   "count": 0,
-   "parsed": 5,
-   "reach": "2027-02-26",
    "homeOnly": false
   },
   {
@@ -592,6 +584,28 @@
    "homeOnly": false
   },
   {
+   "id": "venue:350-brooklyn:0",
+   "label": "350 Brooklyn",
+   "kind": "venue",
+   "url": "https://calendar.google.com/calendar/ical/350brooklyn%40gmail.com/public/basic.ics",
+   "ok": true,
+   "count": 1,
+   "parsed": 125,
+   "reach": "2028-02-01",
+   "homeOnly": false
+  },
+  {
+   "id": "venue:roosevelt-house:0",
+   "label": "Roosevelt House, Hunter College",
+   "kind": "venue",
+   "url": "https://roosevelthouse.hunter.cuny.edu/events",
+   "ok": true,
+   "count": 0,
+   "parsed": 11,
+   "reach": "2026-12-09",
+   "homeOnly": false
+  },
+  {
    "id": "venue:effective-altruism-nyc:0",
    "label": "Effective Altruism NYC",
    "kind": "venue",
@@ -600,28 +614,6 @@
    "count": 1,
    "parsed": 13,
    "reach": "2027-12-11",
-   "homeOnly": false
-  },
-  {
-   "id": "venue:north-brooklyn-mutual-aid:0",
-   "label": "North Brooklyn Mutual Aid",
-   "kind": "venue",
-   "url": "https://calendar.google.com/calendar/ical/greenpointhelpers%40gmail.com/public/basic.ics",
-   "ok": true,
-   "count": 0,
-   "parsed": 86,
-   "reach": "2028-01-31",
-   "homeOnly": false
-  },
-  {
-   "id": "venue:350-brooklyn:0",
-   "label": "350 Brooklyn",
-   "kind": "venue",
-   "url": "https://calendar.google.com/calendar/ical/350brooklyn%40gmail.com/public/basic.ics",
-   "ok": true,
-   "count": 1,
-   "parsed": 126,
-   "reach": "2028-01-31",
    "homeOnly": false
   },
   {
@@ -635,6 +627,17 @@
    "lastGood": "2026-12-23T17:57:59.441Z",
    "homeOnly": true,
    "error": "HTTP 405"
+  },
+  {
+   "id": "venue:north-brooklyn-mutual-aid:0",
+   "label": "North Brooklyn Mutual Aid",
+   "kind": "venue",
+   "url": "https://calendar.google.com/calendar/ical/greenpointhelpers%40gmail.com/public/basic.ics",
+   "ok": true,
+   "count": 0,
+   "parsed": 86,
+   "reach": "2028-01-31",
+   "homeOnly": false
   },
   {
    "id": "venue:smiling-hogshead-ranch:0",
@@ -659,28 +662,6 @@
    "homeOnly": false
   },
   {
-   "id": "venue:rubin:0",
-   "label": "Rubin Museum",
-   "kind": "venue",
-   "url": "https://rubinmuseum.org/events",
-   "ok": true,
-   "count": 0,
-   "parsed": 78,
-   "reach": "2027-02-01",
-   "homeOnly": false
-  },
-  {
-   "id": "venue:roosevelt-house:0",
-   "label": "Roosevelt House, Hunter College",
-   "kind": "venue",
-   "url": "https://roosevelthouse.hunter.cuny.edu/events",
-   "ok": true,
-   "count": 0,
-   "parsed": 11,
-   "reach": "2026-12-09",
-   "homeOnly": false
-  },
-  {
    "id": "venue:all-tech-is-human:0",
    "label": "All Tech Is Human",
    "kind": "venue",
@@ -689,6 +670,28 @@
    "count": 0,
    "parsed": 4,
    "reach": "2027-01-27",
+   "homeOnly": false
+  },
+  {
+   "id": "venue:sunrise-movement-nyc:0",
+   "label": "Sunrise Movement NYC",
+   "kind": "venue",
+   "url": "https://calendar.google.com/calendar/ical/hello%40sunrisenyc.org/public/basic.ics",
+   "ok": true,
+   "count": 0,
+   "parsed": 175,
+   "reach": "2028-02-01",
+   "homeOnly": false
+  },
+  {
+   "id": "venue:new-america:0",
+   "label": "New America",
+   "kind": "venue",
+   "url": "https://www.newamerica.org/events/",
+   "ok": true,
+   "count": 0,
+   "parsed": 5,
+   "reach": "2027-02-26",
    "homeOnly": false
   },
   {
@@ -704,15 +707,16 @@
    "error": "HTTP 403"
   },
   {
-   "id": "venue:sunrise-movement-nyc:0",
-   "label": "Sunrise Movement NYC",
+   "id": "venue:eventbrite-nyc:3",
+   "label": "Eventbrite New York",
    "kind": "venue",
-   "url": "https://calendar.google.com/calendar/ical/hello%40sunrisenyc.org/public/basic.ics",
-   "ok": true,
+   "url": "https://www.eventbrite.com/d/ny--new-york/climate-lecture/",
+   "ok": false,
    "count": 0,
-   "parsed": 174,
-   "reach": "2028-01-31",
-   "homeOnly": false
+   "parsed": 0,
+   "lastGood": "2026-12-23T17:57:59.441Z",
+   "homeOnly": true,
+   "error": "HTTP 405"
   },
   {
    "id": "venue:betanyc:0",
@@ -721,15 +725,15 @@
    "url": "https://www.beta.nyc/events/?ical=1",
    "ok": true,
    "count": 0,
-   "parsed": 1,
-   "reach": "2027-01-21",
+   "parsed": 2,
+   "reach": "2027-02-02",
    "homeOnly": false
   },
   {
-   "id": "venue:eventbrite-nyc:3",
+   "id": "venue:eventbrite-nyc:4",
    "label": "Eventbrite New York",
    "kind": "venue",
-   "url": "https://www.eventbrite.com/d/ny--new-york/climate-lecture/",
+   "url": "https://www.eventbrite.com/d/ny--new-york/artificial-intelligence-talk/",
    "ok": false,
    "count": 0,
    "parsed": 0,
@@ -749,6 +753,17 @@
    "homeOnly": false
   },
   {
+   "id": "venue:luma-nyc:0",
+   "label": "Luma New York",
+   "kind": "venue",
+   "url": "https://api.lu.ma/discover/get-paginated-events?latitude=40.73&longitude=-73.98&pagination_limit=50",
+   "ok": true,
+   "count": 1,
+   "parsed": 794,
+   "reach": "2027-10-27",
+   "homeOnly": false
+  },
+  {
    "id": "venue:park-slope-food-coop:0",
    "label": "Park Slope Food Coop",
    "kind": "venue",
@@ -758,18 +773,6 @@
    "parsed": 1,
    "reach": "2027-01-26",
    "homeOnly": false
-  },
-  {
-   "id": "venue:eventbrite-nyc:4",
-   "label": "Eventbrite New York",
-   "kind": "venue",
-   "url": "https://www.eventbrite.com/d/ny--new-york/artificial-intelligence-talk/",
-   "ok": false,
-   "count": 0,
-   "parsed": 0,
-   "lastGood": "2026-12-23T17:57:59.441Z",
-   "homeOnly": true,
-   "error": "HTTP 405"
   },
   {
    "id": "venue:randall-s-island-park-alliance:0",
@@ -783,14 +786,14 @@
    "homeOnly": false
   },
   {
-   "id": "venue:luma-nyc:0",
-   "label": "Luma New York",
+   "id": "venue:loisaida-center:0",
+   "label": "Loisaida Center",
    "kind": "venue",
-   "url": "https://api.lu.ma/discover/get-paginated-events?latitude=40.73&longitude=-73.98&pagination_limit=50",
+   "url": "https://loisaida.org/events/?ical=1",
    "ok": true,
-   "count": 1,
-   "parsed": 752,
-   "reach": "2027-10-27",
+   "count": 0,
+   "parsed": 65,
+   "reach": "2028-02-02",
    "homeOnly": false
   },
   {
@@ -798,6 +801,17 @@
    "label": "Bushwick Ayuda Mutua",
    "kind": "venue",
    "url": "https://calendar.google.com/calendar/ical/e2ccb510b59ef94691d46c9fa96e8f6de65ef2a82f121d0059ef12ee9c34c88d%40group.calendar.google.com/public/basic.ics",
+   "ok": true,
+   "count": 0,
+   "parsed": 0,
+   "reach": null,
+   "homeOnly": false
+  },
+  {
+   "id": "venue:the-point-cdc:0",
+   "label": "THE POINT CDC",
+   "kind": "venue",
+   "url": "https://calendar.google.com/calendar/ical/c_ece6e2744f97e756c5a07f81630bbbb377f8facf58ac5064cb72accc423e7098%40group.calendar.google.com/public/basic.ics",
    "ok": true,
    "count": 0,
    "parsed": 0,
@@ -816,17 +830,6 @@
    "homeOnly": false
   },
   {
-   "id": "venue:the-point-cdc:0",
-   "label": "THE POINT CDC",
-   "kind": "venue",
-   "url": "https://calendar.google.com/calendar/ical/c_ece6e2744f97e756c5a07f81630bbbb377f8facf58ac5064cb72accc423e7098%40group.calendar.google.com/public/basic.ics",
-   "ok": true,
-   "count": 0,
-   "parsed": 0,
-   "reach": null,
-   "homeOnly": false
-  },
-  {
    "id": "venue:culture-push:0",
    "label": "Culture Push",
    "kind": "venue",
@@ -835,17 +838,6 @@
    "count": 0,
    "parsed": 0,
    "reach": null,
-   "homeOnly": false
-  },
-  {
-   "id": "venue:open-plans:0",
-   "label": "Open Plans",
-   "kind": "venue",
-   "url": "https://www.openplans.org/events?format=json",
-   "ok": true,
-   "count": 0,
-   "parsed": 3,
-   "reach": "2027-05-05",
    "homeOnly": false
   },
   {
@@ -860,6 +852,17 @@
    "homeOnly": false
   },
   {
+   "id": "venue:open-plans:0",
+   "label": "Open Plans",
+   "kind": "venue",
+   "url": "https://www.openplans.org/events?format=json",
+   "ok": true,
+   "count": 0,
+   "parsed": 3,
+   "reach": "2027-05-05",
+   "homeOnly": false
+  },
+  {
    "id": "venue:south-bronx-unite:0",
    "label": "South Bronx Unite",
    "kind": "venue",
@@ -871,14 +874,14 @@
    "homeOnly": false
   },
   {
-   "id": "venue:the-climate-museum:0",
-   "label": "The Climate Museum",
+   "id": "venue:rubin:0",
+   "label": "Rubin Museum",
    "kind": "venue",
-   "url": "https://climatemuseum.org/events?format=json",
+   "url": "https://rubinmuseum.org/events",
    "ok": true,
    "count": 0,
-   "parsed": 0,
-   "reach": null,
+   "parsed": 78,
+   "reach": "2027-02-01",
    "homeOnly": false
   },
   {
@@ -904,6 +907,17 @@
    "homeOnly": false
   },
   {
+   "id": "venue:the-climate-museum:0",
+   "label": "The Climate Museum",
+   "kind": "venue",
+   "url": "https://climatemuseum.org/events?format=json",
+   "ok": true,
+   "count": 0,
+   "parsed": 0,
+   "reach": null,
+   "homeOnly": false
+  },
+  {
    "id": "venue:food-water-watch:0",
    "label": "Food & Water Watch",
    "kind": "venue",
@@ -915,17 +929,6 @@
    "homeOnly": false
   },
   {
-   "id": "venue:cooper-square-committee-cooper-square-clt:0",
-   "label": "Cooper Square Committee & Cooper Square CLT",
-   "kind": "venue",
-   "url": "https://calendar.google.com/calendar/ical/coopersquare%40gmail.com/public/basic.ics",
-   "ok": true,
-   "count": 0,
-   "parsed": 0,
-   "reach": null,
-   "homeOnly": false
-  },
-  {
    "id": "venue:east-new-york-community-land-trust:0",
    "label": "East New York Community Land Trust",
    "kind": "venue",
@@ -934,6 +937,17 @@
    "count": 0,
    "parsed": 98,
    "reach": "2028-01-31",
+   "homeOnly": false
+  },
+  {
+   "id": "venue:cooper-square-committee-cooper-square-clt:0",
+   "label": "Cooper Square Committee & Cooper Square CLT",
+   "kind": "venue",
+   "url": "https://calendar.google.com/calendar/ical/coopersquare%40gmail.com/public/basic.ics",
+   "ok": true,
+   "count": 0,
+   "parsed": 0,
+   "reach": null,
    "homeOnly": false
   },
   {
@@ -970,21 +984,43 @@
    "homeOnly": false
   },
   {
+   "id": "venue:index-space:0",
+   "label": "Index Space",
+   "kind": "venue",
+   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-qdFtD4iSoH7Xj4m",
+   "ok": true,
+   "count": 0,
+   "parsed": 0,
+   "reach": null,
+   "homeOnly": false
+  },
+  {
+   "id": "venue:earth-matter-ny:0",
+   "label": "Earth Matter NY",
+   "kind": "venue",
+   "url": "https://earthmatter.org/events/feed/",
+   "ok": true,
+   "count": 0,
+   "parsed": 10,
+   "reach": "2027-03-08",
+   "homeOnly": false
+  },
+  {
    "id": "venue:nyc-resistor:0",
    "label": "NYC Resistor",
    "kind": "venue",
    "url": "https://calendar.google.com/calendar/ical/p2m2av9dhrh4n1ub7jlsc68s7o%40group.calendar.google.com/public/basic.ics",
    "ok": true,
    "count": 0,
-   "parsed": 379,
-   "reach": "2028-01-31",
+   "parsed": 380,
+   "reach": "2028-02-01",
    "homeOnly": false
   },
   {
-   "id": "venue:index-space:0",
-   "label": "Index Space",
+   "id": "venue:st-lydia-s:0",
+   "label": "St. Lydia's",
    "kind": "venue",
-   "url": "https://api.lu.ma/ics/get?entity=calendar&id=cal-qdFtD4iSoH7Xj4m",
+   "url": "https://www.stlydias.org/events?format=json",
    "ok": true,
    "count": 0,
    "parsed": 0,
@@ -998,19 +1034,8 @@
    "url": "https://www.judson.org/calendar?format=json",
    "ok": true,
    "count": 0,
-   "parsed": 55,
+   "parsed": 53,
    "reach": "2027-02-28",
-   "homeOnly": false
-  },
-  {
-   "id": "venue:st-lydia-s:0",
-   "label": "St. Lydia's",
-   "kind": "venue",
-   "url": "https://www.stlydias.org/events?format=json",
-   "ok": true,
-   "count": 0,
-   "parsed": 0,
-   "reach": null,
    "homeOnly": false
   },
   {
@@ -1058,51 +1083,6 @@
    "homeOnly": false
   },
   {
-   "id": "venue:loisaida-center:0",
-   "label": "Loisaida Center",
-   "kind": "venue",
-   "url": "https://loisaida.org/events/?ical=1",
-   "ok": false,
-   "count": 0,
-   "parsed": 0,
-   "lastGood": "2026-12-24T17:49:23.225Z",
-   "homeOnly": false,
-   "error": "fetch failed"
-  },
-  {
-   "id": "venue:ny-society-for-ethical-culture:0",
-   "label": "NY Society for Ethical Culture",
-   "kind": "venue",
-   "url": "https://ethical.nyc/events/?ical=1",
-   "ok": true,
-   "count": 0,
-   "parsed": 348,
-   "reach": "2028-01-30",
-   "homeOnly": false
-  },
-  {
-   "id": "venue:the-people-s-forum:0",
-   "label": "The People's Forum",
-   "kind": "venue",
-   "url": "https://peoplesforum.org/calendar/?ical=1",
-   "ok": true,
-   "count": 0,
-   "parsed": 3,
-   "reach": "2027-02-02",
-   "homeOnly": false
-  },
-  {
-   "id": "venue:earth-matter-ny:0",
-   "label": "Earth Matter NY",
-   "kind": "venue",
-   "url": "https://earthmatter.org/events/feed/",
-   "ok": true,
-   "count": 0,
-   "parsed": 10,
-   "reach": "2027-03-01",
-   "homeOnly": false
-  },
-  {
    "id": "venue:the-psychedelic-assembly:0",
    "label": "The Psychedelic Assembly",
    "kind": "venue",
@@ -1125,17 +1105,6 @@
    "homeOnly": false
   },
   {
-   "id": "venue:creative-time:0",
-   "label": "Creative Time",
-   "kind": "venue",
-   "url": "https://creativetime.org/events/",
-   "ok": true,
-   "count": 0,
-   "parsed": 33,
-   "reach": "2027-05-11",
-   "homeOnly": false
-  },
-  {
    "id": "venue:regional-plan-association-rpa:0",
    "label": "Regional Plan Association (RPA)",
    "kind": "venue",
@@ -1155,6 +1124,17 @@
    "count": 0,
    "parsed": 338,
    "reach": "2026-04-04",
+   "homeOnly": false
+  },
+  {
+   "id": "venue:creative-time:0",
+   "label": "Creative Time",
+   "kind": "venue",
+   "url": "https://creativetime.org/events/",
+   "ok": true,
+   "count": 0,
+   "parsed": 33,
+   "reach": "2027-05-11",
    "homeOnly": false
   },
   {
@@ -1191,6 +1171,17 @@
    "homeOnly": false
   },
   {
+   "id": "venue:the-people-s-forum:0",
+   "label": "The People's Forum",
+   "kind": "venue",
+   "url": "https://peoplesforum.org/calendar/?ical=1",
+   "ok": true,
+   "count": 0,
+   "parsed": 3,
+   "reach": "2027-02-02",
+   "homeOnly": false
+  },
+  {
    "id": "venue:make-the-road-new-york:0",
    "label": "Make the Road New York",
    "kind": "venue",
@@ -1199,6 +1190,17 @@
    "count": 0,
    "parsed": 0,
    "reach": null,
+   "homeOnly": false
+  },
+  {
+   "id": "venue:brooklyn-zen-center:0",
+   "label": "Brooklyn Zen Center",
+   "kind": "venue",
+   "url": "https://brooklynzen.org/events/",
+   "ok": true,
+   "count": 0,
+   "parsed": 12,
+   "reach": "2027-02-13",
    "homeOnly": false
   },
   {
@@ -1246,6 +1248,17 @@
    "homeOnly": false
   },
   {
+   "id": "venue:waterfront-alliance:0",
+   "label": "Waterfront Alliance",
+   "kind": "venue",
+   "url": "https://waterfrontalliance.org/events/",
+   "ok": true,
+   "count": 0,
+   "parsed": 23,
+   "reach": "2027-10-29",
+   "homeOnly": false
+  },
+  {
    "id": "venue:employee-ownership-nyc-owner-to-owners:0",
    "label": "Employee Ownership NYC / Owner to Owners",
    "kind": "venue",
@@ -1257,14 +1270,14 @@
    "homeOnly": false
   },
   {
-   "id": "venue:brooklyn-zen-center:0",
-   "label": "Brooklyn Zen Center",
+   "id": "venue:ny-society-for-ethical-culture:0",
+   "label": "NY Society for Ethical Culture",
    "kind": "venue",
-   "url": "https://brooklynzen.org/events/",
+   "url": "https://ethical.nyc/events/?ical=1",
    "ok": true,
    "count": 0,
-   "parsed": 12,
-   "reach": "2027-02-13",
+   "parsed": 347,
+   "reach": "2028-01-30",
    "homeOnly": false
   },
   {
@@ -1279,25 +1292,14 @@
    "homeOnly": false
   },
   {
-   "id": "venue:data-society:0",
-   "label": "Data & Society",
+   "id": "venue:interference:0",
+   "label": "Interference Archive",
    "kind": "venue",
-   "url": "https://datasociety.net/events/",
+   "url": "https://interferencearchive.org/events",
    "ok": true,
    "count": 0,
-   "parsed": 11,
-   "reach": "2026-12-15",
-   "homeOnly": false
-  },
-  {
-   "id": "venue:brooklyn-institute-for-social-research:0",
-   "label": "Brooklyn Institute for Social Research",
-   "kind": "venue",
-   "url": "https://thebrooklyninstitute.com/events/",
-   "ok": true,
-   "count": 0,
-   "parsed": 154,
-   "reach": "2026-12-04",
+   "parsed": 50,
+   "reach": "2027-01-16",
    "homeOnly": false
   },
   {
@@ -1313,25 +1315,25 @@
    "error": "HTTP 403"
   },
   {
-   "id": "venue:waterfront-alliance:0",
-   "label": "Waterfront Alliance",
+   "id": "venue:brooklyn-institute-for-social-research:0",
+   "label": "Brooklyn Institute for Social Research",
    "kind": "venue",
-   "url": "https://waterfrontalliance.org/events/",
+   "url": "https://thebrooklyninstitute.com/events/",
    "ok": true,
    "count": 0,
-   "parsed": 23,
-   "reach": "2027-10-29",
+   "parsed": 154,
+   "reach": "2026-12-04",
    "homeOnly": false
   },
   {
-   "id": "venue:roosevelt-institute:0",
-   "label": "Roosevelt Institute",
+   "id": "venue:data-society:0",
+   "label": "Data & Society",
    "kind": "venue",
-   "url": "https://rooseveltinstitute.org/event",
+   "url": "https://datasociety.net/events/",
    "ok": true,
    "count": 0,
-   "parsed": 7,
-   "reach": "2026-12-08",
+   "parsed": 11,
+   "reach": "2026-12-15",
    "homeOnly": false
   },
   {
@@ -1357,14 +1359,14 @@
    "homeOnly": false
   },
   {
-   "id": "venue:the-new-york-society-library:0",
-   "label": "The New York Society Library",
+   "id": "venue:roosevelt-institute:0",
+   "label": "Roosevelt Institute",
    "kind": "venue",
-   "url": "https://www.nysoclib.org/events",
+   "url": "https://rooseveltinstitute.org/event",
    "ok": true,
    "count": 0,
-   "parsed": 90,
-   "reach": "2027-01-31",
+   "parsed": 7,
+   "reach": "2026-12-08",
    "homeOnly": false
   },
   {
@@ -1385,8 +1387,8 @@
    "url": "https://www.haymarketbooks.org/events",
    "ok": true,
    "count": 0,
-   "parsed": 1,
-   "reach": "2027-01-15",
+   "parsed": 2,
+   "reach": "2027-01-19",
    "homeOnly": false
   },
   {
@@ -1424,6 +1426,17 @@
    "error": "HTTP 429"
   },
   {
+   "id": "venue:the-new-york-society-library:0",
+   "label": "The New York Society Library",
+   "kind": "venue",
+   "url": "https://www.nysoclib.org/events",
+   "ok": true,
+   "count": 0,
+   "parsed": 89,
+   "reach": "2027-02-04",
+   "homeOnly": false
+  },
+  {
    "id": "venue:institute-for-policy-studies:0",
    "label": "Institute for Policy Studies",
    "kind": "venue",
@@ -1432,17 +1445,6 @@
    "count": 0,
    "parsed": 0,
    "reach": null,
-   "homeOnly": false
-  },
-  {
-   "id": "venue:skirball-center-nyu:0",
-   "label": "Skirball Center NYU",
-   "kind": "venue",
-   "url": "https://nyuskirball.org/whats-on/",
-   "ok": true,
-   "count": 0,
-   "parsed": 1,
-   "reach": "2027-01-24",
    "homeOnly": false
   },
   {
@@ -1457,14 +1459,14 @@
    "homeOnly": false
   },
   {
-   "id": "venue:columbia:0",
-   "label": "Columbia University",
+   "id": "venue:skirball-center-nyu:0",
+   "label": "Skirball Center NYU",
    "kind": "venue",
-   "url": "https://events.columbia.edu/feeder/main/eventsFeed.do?f=y&sort=dtstart.utc:asc&fexpr=(categories.href!=%22/public/.bedework/categories/sys/Ongoing%22)&skinName=list-json&count=100",
+   "url": "https://nyuskirball.org/whats-on/",
    "ok": true,
-   "count": 1,
-   "parsed": 623,
-   "reach": "2027-12-23",
+   "count": 0,
+   "parsed": 1,
+   "reach": "2027-01-24",
    "homeOnly": false
   },
   {
@@ -1479,28 +1481,6 @@
    "homeOnly": false
   },
   {
-   "id": "venue:interference:0",
-   "label": "Interference Archive",
-   "kind": "venue",
-   "url": "https://interferencearchive.org/events",
-   "ok": true,
-   "count": 0,
-   "parsed": 49,
-   "reach": "2026-12-28",
-   "homeOnly": false
-  },
-  {
-   "id": "venue:earth4all:0",
-   "label": "Earth4All",
-   "kind": "venue",
-   "url": "https://earth4all.life/event-list/",
-   "ok": true,
-   "count": 0,
-   "parsed": 12,
-   "reach": "2027-02-22",
-   "homeOnly": false
-  },
-  {
    "id": "venue:centre-for-the-understanding-of-sustainable-prosperity:0",
    "label": "Centre for the Understanding of Sustainable Prosperity",
    "kind": "venue",
@@ -1512,25 +1492,26 @@
    "homeOnly": false
   },
   {
-   "id": "venue:strand:0",
-   "label": "The Strand",
+   "id": "venue:wendy-s-subway:0",
+   "label": "Wendy's Subway",
    "kind": "venue",
-   "url": "https://www.eventbrite.com/o/strand-bookstore-30058841244",
+   "url": "https://www.wendyssubway.com/programs",
+   "ok": false,
+   "count": 0,
+   "parsed": 0,
+   "lastGood": "2026-12-23T17:57:59.441Z",
+   "homeOnly": true,
+   "error": "fetch failed"
+  },
+  {
+   "id": "venue:earth4all:0",
+   "label": "Earth4All",
+   "kind": "venue",
+   "url": "https://earth4all.life/event-list/",
    "ok": true,
    "count": 0,
    "parsed": 12,
-   "reach": "2027-01-28",
-   "homeOnly": true
-  },
-  {
-   "id": "venue:life-itself:0",
-   "label": "Life Itself",
-   "kind": "venue",
-   "url": "https://lifeitself.org/events",
-   "ok": true,
-   "count": 0,
-   "parsed": 0,
-   "reach": null,
+   "reach": "2027-02-22",
    "homeOnly": false
   },
   {
@@ -1545,27 +1526,59 @@
    "homeOnly": false
   },
   {
+   "id": "venue:columbia:0",
+   "label": "Columbia University",
+   "kind": "venue",
+   "url": "https://events.columbia.edu/feeder/main/eventsFeed.do?f=y&sort=dtstart.utc:asc&fexpr=(categories.href!=%22/public/.bedework/categories/sys/Ongoing%22)&skinName=list-json&count=100",
+   "ok": true,
+   "count": 1,
+   "parsed": 622,
+   "reach": "2027-12-23",
+   "homeOnly": false
+  },
+  {
+   "id": "venue:life-itself:0",
+   "label": "Life Itself",
+   "kind": "venue",
+   "url": "https://lifeitself.org/events",
+   "ok": true,
+   "count": 0,
+   "parsed": 0,
+   "reach": null,
+   "homeOnly": false
+  },
+  {
+   "id": "venue:strand:0",
+   "label": "The Strand",
+   "kind": "venue",
+   "url": "https://www.eventbrite.com/o/strand-bookstore-30058841244",
+   "ok": true,
+   "count": 0,
+   "parsed": 0,
+   "reach": null,
+   "homeOnly": true
+  },
+  {
+   "id": "venue:we-act-for-environmental-justice:0",
+   "label": "WE ACT for Environmental Justice",
+   "kind": "venue",
+   "url": "https://weact.org/events",
+   "ok": true,
+   "count": 0,
+   "parsed": 1,
+   "reach": "2027-01-19",
+   "homeOnly": false
+  },
+  {
    "id": "venue:greenlight:0",
    "label": "Greenlight Bookstore",
    "kind": "venue",
    "url": "https://www.eventbrite.com/o/greenlight-bookstore-13064382976",
    "ok": true,
    "count": 0,
-   "parsed": 12,
-   "reach": "2027-01-26",
-   "homeOnly": true
-  },
-  {
-   "id": "venue:wendy-s-subway:0",
-   "label": "Wendy's Subway",
-   "kind": "venue",
-   "url": "https://www.wendyssubway.com/programs",
-   "ok": false,
-   "count": 0,
    "parsed": 0,
-   "lastGood": "2026-12-23T17:57:59.441Z",
-   "homeOnly": true,
-   "error": "fetch failed"
+   "reach": null,
+   "homeOnly": true
   },
   {
    "id": "venue:books-are-magic:0",
@@ -1590,14 +1603,14 @@
    "homeOnly": true
   },
   {
-   "id": "venue:we-act-for-environmental-justice:0",
-   "label": "WE ACT for Environmental Justice",
+   "id": "venue:les-ecology-center:0",
+   "label": "LES Ecology Center",
    "kind": "venue",
-   "url": "https://weact.org/events",
+   "url": "https://www.lesecologycenter.org/events/?ical=1",
    "ok": true,
    "count": 0,
-   "parsed": 1,
-   "reach": "2027-01-19",
+   "parsed": 800,
+   "reach": "2028-01-24",
    "homeOnly": false
   },
   {
@@ -1612,17 +1625,6 @@
    "homeOnly": true
   },
   {
-   "id": "venue:housing-works:0",
-   "label": "Housing Works Bookstore",
-   "kind": "venue",
-   "url": "https://www.eventbrite.com/o/housing-works-bookstore-6548340747",
-   "ok": true,
-   "count": 0,
-   "parsed": 1,
-   "reach": "2027-01-19",
-   "homeOnly": true
-  },
-  {
    "id": "venue:club-of-rome:0",
    "label": "Club of Rome",
    "kind": "venue",
@@ -1634,15 +1636,15 @@
    "homeOnly": false
   },
   {
-   "id": "venue:les-ecology-center:0",
-   "label": "LES Ecology Center",
+   "id": "venue:housing-works:0",
+   "label": "Housing Works Bookstore",
    "kind": "venue",
-   "url": "https://www.lesecologycenter.org/events/?ical=1",
+   "url": "https://www.eventbrite.com/o/housing-works-bookstore-6548340747",
    "ok": true,
    "count": 0,
-   "parsed": 800,
-   "reach": "2028-01-23",
-   "homeOnly": false
+   "parsed": 1,
+   "reach": "2027-01-19",
+   "homeOnly": true
   },
   {
    "id": "venue:pt-knitwear:0",
@@ -1651,8 +1653,8 @@
    "url": "https://www.eventbrite.com/o/pt-knitwear-41790821233",
    "ok": true,
    "count": 0,
-   "parsed": 12,
-   "reach": "2027-01-30",
+   "parsed": 0,
+   "reach": null,
    "homeOnly": true
   },
   {
@@ -1662,8 +1664,19 @@
    "url": "https://www.eventbrite.com/o/hive-mind-books-79929425663",
    "ok": true,
    "count": 0,
-   "parsed": 12,
-   "reach": "2027-01-26",
+   "parsed": 0,
+   "reach": null,
+   "homeOnly": true
+  },
+  {
+   "id": "venue:lofty-pigeon:0",
+   "label": "Lofty Pigeon Books",
+   "kind": "venue",
+   "url": "https://www.eventbrite.com/o/lofty-pigeon-books-70958284203",
+   "ok": true,
+   "count": 0,
+   "parsed": 0,
+   "reach": null,
    "homeOnly": true
   },
   {
@@ -1676,17 +1689,6 @@
    "parsed": 51,
    "reach": "2026-09-28",
    "homeOnly": false
-  },
-  {
-   "id": "venue:lofty-pigeon:0",
-   "label": "Lofty Pigeon Books",
-   "kind": "venue",
-   "url": "https://www.eventbrite.com/o/lofty-pigeon-books-70958284203",
-   "ok": true,
-   "count": 0,
-   "parsed": 5,
-   "reach": "2027-02-03",
-   "homeOnly": true
   },
   {
    "id": "venue:book-club-bar:0",
@@ -1788,7 +1790,7 @@
    "url": "https://www.eventbrite.com/o/bureau-of-general-services-queer-division-121271543808",
    "ok": true,
    "count": 0,
-   "parsed": 3,
+   "parsed": 4,
    "reach": "2027-02-12",
    "homeOnly": true
   },
@@ -1800,7 +1802,7 @@
    "ok": true,
    "count": 0,
    "parsed": 12,
-   "reach": "2027-01-17",
+   "reach": "2027-01-18",
    "homeOnly": true
   },
   {
@@ -1810,8 +1812,8 @@
    "url": "https://www.eventbrite.com/o/cooper-union-for-the-advancement-of-science-art-13227280331",
    "ok": true,
    "count": 0,
-   "parsed": 1,
-   "reach": "2027-01-26",
+   "parsed": 0,
+   "reach": null,
    "homeOnly": true
   },
   {
@@ -2539,7 +2541,7 @@
    "firstSeen": "2026-11-07T00:24:47.448Z"
   },
   {
-   "id": "d3cb31b8b38e",
+   "id": "ed1a76384668",
    "title": "Renesan Institute for Lifelong Learning, Santa Fe, NM (in person)",
    "authorIds": [
     "melanie-mitchell"
@@ -2547,9 +2549,9 @@
    "authors": [
     "Melanie Mitchell"
    ],
-   "day": "2027-03-09",
+   "day": "2027-03-10",
    "endDay": null,
-   "start": "2027-03-09T17:00:00.000Z",
+   "start": "2027-03-10T17:00:00.000Z",
    "end": null,
    "allDay": true,
    "timeText": null,
@@ -2568,7 +2570,7 @@
    "sourceId": "author:melanie-mitchell:0",
    "sourceLabel": "Melanie Mitchell's site",
    "alsoAt": [],
-   "firstSeen": "2026-12-19T15:57:16.966Z"
+   "firstSeen": "2026-12-29T11:26:19.039Z"
   },
   {
    "id": "bcae43bba12d",
@@ -3338,47 +3340,47 @@
  "pages": {
   "charles-eisenstein": {
    "hash": "87845090bf45b9148785be037ee701647e53233f",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "iain-mcgilchrist": {
    "hash": "ce5cd187ac9c89275a02ff62ce32f3a2e2002595",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-11-24T21:22:45.441Z"
   },
   "adam-tooze": {
    "hash": "2e4f20b26af36b987304c5489a82a0d92d07edd9",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "bayo-akomolafe": {
    "hash": "80008aac67bbebe8394a702e13e6ddc09a564379",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "lene-rachel-andersen": {
    "hash": "7ac5005a574f6a737a0fd55f280cec288b7fa234",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-11-26T20:15:40.548Z"
   },
   "rebecca-solnit": {
    "hash": "08bef48d9c3725fc24d921106a2ea8148d27d4ed",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "peter-turchin": {
    "hash": "be293ff60c7fe194cb36f556b9c1f114ea9b4d21",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-02T09:08:07.519Z"
   },
   "timothy-snyder": {
    "hash": "246e6939e1bec2ee30c954cde1abaa83aaa6dcca",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "yuval-noah-harari": {
    "hash": "c423f92882e39585c5af05f1f64d721a3919693d",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-24T17:49:23.225Z"
   },
   "jeremy-lent": {
@@ -3388,17 +3390,17 @@
   },
   "timnit-gebru": {
    "hash": "79083f5793ed94c54011fe09c785332f1ac972df",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-19T15:57:16.966Z"
   },
   "karen-hao": {
    "hash": "362ba63c24a62ba3d11df4b7a2a8efb28f5e0b14",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "douglas-rushkoff": {
    "hash": "a205616d5ec54443de7176829fd2bbf04a56c3c8",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-08T00:35:32.442Z"
   },
   "audrey-tang": {
@@ -3408,127 +3410,127 @@
   },
   "rutger-bregman": {
    "hash": "45edadde964f96761bc95091b8aad7b69e69d5c3",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-18T16:50:02.588Z"
   },
   "marjorie-kelly": {
    "hash": "d90279c72e23b89893c1374b79a9e69959662672",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-24T17:49:23.225Z"
   },
   "michael-e-mann": {
    "hash": "904de6446e41bf83f2cebe244bb691e1bc85074e",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-13T03:01:58.142Z"
   },
   "cory-doctorow": {
    "hash": "d8755f7a9a478803f0f741e670c2e0f57f7a3a80",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-25T17:50:42.334Z"
   },
   "alex-hanna": {
    "hash": "d299c53aff65b527ac5be127273280d76b5592df",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "katharine-hayhoe": {
    "hash": "9107f7b3dd0032df91be9b89fc5852a07c79b7a6",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-21T20:19:15.992Z"
   },
   "dougald-hine": {
    "hash": "0a72abdd7da738950a49a9b529b83a0bda66b8d6",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "johann-hari": {
    "hash": "943420bda0c51a8e86f173895deb296beb96e398",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-24T17:49:23.225Z"
   },
   "amitav-ghosh": {
    "hash": "2be141812879830e270e8f783ed217339408c10e",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "andrew-boyd": {
    "hash": "7f03806d7359c3e07eb7f5a0ed4c28698f92fa7e",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "david-korten": {
-   "hash": "f4deab0e7eb684802faaa5df7557871444aa94b7",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
-   "changedAt": "2026-12-28T11:25:18.444Z"
+   "hash": "91e971003320061bd78c935b98e599894e140a2f",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
+   "changedAt": "2026-12-29T11:26:19.039Z"
   },
   "hunter-lovins": {
    "hash": "3bfa1fdc3c5245e12cda5d1e24a989aaba90c13d",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "james-bridle": {
    "hash": "1d424bd5ea6a0e844d7e9095becf1ad1f99d4568",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-17T17:15:31.819Z"
   },
   "samantha-sweetwater": {
    "hash": "d319618dae0d708779a900adfed08c7db1de20e2",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-04T19:47:44.407Z"
   },
   "david-abram": {
    "hash": "71f9d256d6b70b41f60161da8075c86de65d2736",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-24T17:49:23.225Z"
   },
   "thomas-piketty": {
    "hash": "e2522c984e30e20caccb178b083da67f440ca195",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-04T19:47:44.407Z"
   },
   "starhawk": {
    "hash": "fddaacaf213ddebbf6afd01b308318ee83021e8d",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-20T16:13:49.258Z"
   },
   "chris-smaje": {
-   "hash": "66b61c26fdae800f24da7d553fcf4c3cabba9c7f",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
-   "changedAt": "2026-12-28T11:25:18.444Z"
+   "hash": "b6f1048d37dcf943b05ec787b4b8a2b29e9fcea1",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
+   "changedAt": "2026-12-29T11:26:19.039Z"
   },
   "becky-chambers": {
    "hash": "141027c91d174aa7db797a64d1858834c1a7cef5",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-11-08T17:07:41.269Z"
   },
   "leanne-betasamosake-simpson": {
    "hash": "debd77a0f4f677e33902e25ea6e707c673f12874",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "neal-stephenson": {
    "hash": "214d78cab9c8eab32a1b37d0fc39c252759bf2f7",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "laurie-laybourn": {
    "hash": "c6c0a2125c8799bdadcd40948d7e6b8e44332732",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-21T20:19:15.992Z"
   },
   "david-bollier": {
-   "hash": "ae93897fc8329121c96487c470acb0dae75635c8",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
-   "changedAt": "2026-12-28T11:25:18.444Z"
+   "hash": "6db710dd9f1b3c5a475a3ebc1a27e81116fa50a9",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
+   "changedAt": "2026-12-29T11:26:19.039Z"
   },
   "jorgen-randers": {
    "hash": "8ba6068530c3ce65aada56829189167efb34d65d",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-01T00:09:08.645Z"
   },
   "anne-therese-gennari": {
    "hash": "b06ff767bca0614eb3ec182b193437f0aa81fd99",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-22T18:01:46.060Z"
   },
   "matthias-schmelzer": {
@@ -3538,32 +3540,32 @@
   },
   "naomi-klein": {
    "hash": "4152095264805a96de0cb7c772bea72cf848feaa",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-04T19:47:44.407Z"
   },
   "peter-frase": {
    "hash": "4529418fb99971327f800c79ce392153a35dc428",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "matt-haig": {
    "hash": "6c13eb6dbd059e7229f22c149a87a1e6ad91d11c",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   },
   "rupert-read": {
    "hash": "dce010bbace584083e3493285aa42375bacbd921",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": "2026-12-20T16:13:49.258Z"
   },
   "melanie-mitchell": {
-   "hash": "d5efbb57bf8bcab6e2f675540b29f41b7f5ed5b3",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
-   "changedAt": "2026-12-28T11:25:18.444Z"
+   "hash": "93fa7eb13f98de863b11fe4bae2aba8128f65c81",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
+   "changedAt": "2026-12-29T11:26:19.039Z"
   },
   "llewellyn-vaughan-lee": {
    "hash": "059b81f362e539226682b85311e404be5dd8ebf3",
-   "checkedAt": "2026-12-28T11:25:18.444Z",
+   "checkedAt": "2026-12-29T11:26:19.039Z",
    "changedAt": null
   }
  }
